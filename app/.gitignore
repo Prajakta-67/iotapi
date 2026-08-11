@@ -1,0 +1,12 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python compiled cache
+__pycache__/
+*.py[cod]
+
+# Environment variables & database files
+.env
+*.sqlite
+*.db
